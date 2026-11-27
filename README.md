@@ -4,4 +4,7 @@ This is a demo project created to gain skills in working with Git.
 
 ---
 
-Aleksandr Samoilenko
+Anton Samoilenko
+ГЛАДИТЬ ПЧЁЛ
+Жабки жабки
+Шмели пасутся
